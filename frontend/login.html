@@ -1,0 +1,221 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login | WorkSim AI</title>
+    <link rel="stylesheet" href="login.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <div class="grid-bg"></div>
+
+    <header class="navbar">
+        <a href="index.html" class="brand">
+            <span class="brand-icon">✦</span>
+            WorkSim<span class="brand-ai">AI</span>
+        </a>
+        <a href="signup.html" class="top-link">Create Account <span>↗</span></a>
+    </header>
+
+    <main class="login-layout">
+
+        <section class="login-panel">
+            <div class="welcome-tag">
+                <span class="pulse"></span>
+                YOUR PROFESSIONAL JOURNEY STARTS HERE
+            </div>
+
+            <h1>Welcome<br> <span>Back!</span></h1>
+
+            <p class="intro">
+                Sign in to your workspace and continue your
+                journey through real-world company simulations.
+            </p>
+
+            <form id="loginForm">
+
+                <label for="email">Email Address</label>
+                <input
+                    type="email"
+                    id="email"
+                    placeholder="Enter your email address"
+                    autocomplete="email"
+                    required
+                >
+
+                <div class="password-heading">
+                    <label for="password">Password</label>
+                    <a href="#" id="forgotLink">Forgot password?</a>
+                </div>
+
+                <div class="password-box">
+                    <input
+                        type="password"
+                        id="password"
+                        placeholder="Enter your password"
+                        autocomplete="current-password"
+                        required
+                    >
+                    <button type="button" id="togglePassword"
+                            aria-label="Show password">Show</button>
+                </div>
+
+                <label class="remember">
+                    <input type="checkbox" id="remember">
+                    <span>Remember me</span>
+                </label>
+
+                <button type="submit" class="login-btn">
+                    Sign In <span>→</span>
+                </button>
+
+                <p id="message" class="message" aria-live="polite"></p>
+            </form>
+
+            <div class="divider"><span>OR</span></div>
+
+            <p class="signup-text">
+                New to WorkSim AI?
+                <a href="signup.html">Create an account</a>
+            </p>
+
+            <p class="bottom-text">
+                Build skills. Gain experience. Shape your future.
+            </p>
+        </section>
+
+        <section class="visual-panel">
+            <div class="visual-glow"></div>
+            <div class="tech-label">
+                <span class="pulse"></span>
+                INTELLIGENT WORK SIMULATION
+            </div>
+
+            <div class="robot-stage">
+
+                <div class="orbit orbit-1"></div>
+                <div class="orbit orbit-2"></div>
+
+                <div class="robot-halo"></div>
+
+                <svg class="robot" viewBox="0 0 400 430"
+                     xmlns="http://www.w3.org/2000/svg">
+
+                    <defs>
+                        <linearGradient id="robotBody" x1="0" y1="0" x2="1" y2="1">
+                            <stop offset="0%" stop-color="#ffffff"/>
+                            <stop offset="55%" stop-color="#c7d8ff"/>
+                            <stop offset="100%" stop-color="#8296ff"/>
+                        </linearGradient>
+
+                        <linearGradient id="robotBlue" x1="0" y1="0" x2="1" y2="1">
+                            <stop offset="0%" stop-color="#43f5ff"/>
+                            <stop offset="100%" stop-color="#7550ff"/>
+                        </linearGradient>
+
+                        <filter id="robotGlow">
+                            <feGaussianBlur stdDeviation="7" result="blur"/>
+                            <feMerge>
+                                <feMergeNode in="blur"/>
+                                <feMergeNode in="SourceGraphic"/>
+                            </feMerge>
+                        </filter>
+                    </defs>
+
+                    <!-- Antenna -->
+                    <path d="M200 75 V35" stroke="#8c9cff" stroke-width="7"
+                          stroke-linecap="round"/>
+                    <circle cx="200" cy="25" r="12" fill="#45efff"
+                            filter="url(#robotGlow)"/>
+
+                    <!-- Arms -->
+                    <path d="M112 205 Q65 183 39 225 L12 248
+                             Q8 261 25 270 L65 280
+                             Q96 266 135 246 Z"
+                          fill="url(#robotBody)" stroke="#7deaff" stroke-width="3"/>
+
+                    <path d="M288 205 Q335 183 361 225 L388 248
+                             Q392 261 375 270 L335 280
+                             Q304 266 265 246 Z"
+                          fill="url(#robotBody)" stroke="#7deaff" stroke-width="3"/>
+
+                    <!-- Legs -->
+                    <path d="M143 330 L126 395 Q150 414 183 396 L187 340"
+                          fill="url(#robotBody)" stroke="#8ccaff" stroke-width="3"/>
+
+                    <path d="M213 340 L217 396 Q250 414 274 395 L257 330"
+                          fill="url(#robotBody)" stroke="#8ccaff" stroke-width="3"/>
+
+                    <!-- Main body -->
+                    <path d="M125 220 Q200 190 275 220
+                             L295 337 Q200 380 105 337 Z"
+                          fill="url(#robotBody)" stroke="#a7d5ff" stroke-width="3"/>
+
+                    <!-- Chest screen -->
+                    <rect x="153" y="251" width="94" height="67"
+                          rx="17" fill="#17204d" stroke="#4deaff" stroke-width="3"/>
+
+                    <circle cx="200" cy="284" r="15"
+                            fill="#3df0ff" filter="url(#robotGlow)"/>
+
+                    <!-- Head -->
+                    <rect x="88" y="70" width="224" height="170"
+                          rx="65" fill="url(#robotBody)"
+                          stroke="#b9ddff" stroke-width="4"/>
+
+                    <!-- Face screen -->
+                    <rect x="106" y="106" width="188" height="104"
+                          rx="46" fill="#101a49"
+                          stroke="#4ceaff" stroke-width="3"/>
+
+                    <!-- Eyes -->
+                    <ellipse cx="155" cy="157" rx="21" ry="29"
+                             fill="none" stroke="#39efff" stroke-width="7"
+                             filter="url(#robotGlow)"/>
+
+                    <ellipse cx="245" cy="157" rx="21" ry="29"
+                             fill="none" stroke="#39efff" stroke-width="7"
+                             filter="url(#robotGlow)"/>
+
+                    <circle cx="200" cy="225" r="5" fill="#55eaff"/>
+                </svg>
+
+                <div class="floating-info info-one">
+                    <span class="info-icon">✦</span>
+                    <div>
+                        <strong>AI AGENT</strong>
+                        <small>Ready to assist</small>
+                    </div>
+                    <span class="online"></span>
+                </div>
+
+                <div class="floating-info info-two">
+                    <span class="info-icon">⌘</span>
+                    <div>
+                        <strong>REAL-WORLD TASKS</strong>
+                        <small>Learn by doing</small>
+                    </div>
+                </div>
+            </div>
+
+            <div class="visual-caption">
+                <h2>More Than Learning.</h2>
+                <h2 class="gradient-text">Real Work Experience.</h2>
+                <p>Discover your potential with intelligent AI agents.</p>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        © 2026 WorkSim AI. All rights reserved.
+    </footer>
+
+    <script src="login.js"></script>
+</body>
+</html>

@@ -1,0 +1,513 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WorkSim AI | Career Simulation</title>
+    <link rel="stylesheet" href="dashboard.css">
+</head>
+<body>
+
+<div class="app">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+
+        <a href="dashboard.html" class="brand">
+            <span>✦</span> WorkSim <b>AI</b>
+        </a>
+
+        <div class="profile-mini">
+            <div class="avatar">✦</div>
+            <div>
+                <strong id="sidebarName">Learner</strong>
+                <small>Career Explorer</small>
+            </div>
+        </div>
+
+        <p class="nav-label">WORKSPACE</p>
+
+        <nav class="side-nav">
+            <a href="#overview" class="nav-link active">▦ <span>Dashboard</span></a>
+            <a href="#industries" class="nav-link">◈ <span>Industries</span></a>
+            <a href="#companies" class="nav-link">▣ <span>Companies</span></a>
+            <a href="#missions" class="nav-link">▤ <span>My Missions</span></a>
+            <a href="#agents" class="nav-link">✧ <span>AI Agents</span></a>
+            <a href="#ai-chat" class="nav-link">💬 <span>AI Assistant</span></a>
+            <a href="#performance" class="nav-link">▥ <span>Performance</span></a>
+            <a href="#leaderboard" class="nav-link">🏆 <span>Leaderboard</span></a>
+            <a href="#submission" class="nav-link">⇧ <span>Submit Work</span></a>
+        </nav>
+
+        <div class="sidebar-bottom">
+            <div class="level-card">
+                <div class="trophy">🏆</div>
+                <h3>Become a Pro!</h3>
+                <p>Complete missions, earn XP and unlock new challenges.</p>
+            </div>
+
+            <button id="logoutBtn" class="logout-btn">↪ Logout</button>
+        </div>
+
+    </aside>
+
+
+    <!-- MAIN CONTENT -->
+    <main class="main-content">
+
+        <!-- TOPBAR -->
+        <header class="topbar">
+            <div>
+                <span class="top-caption">WORKSIM AI · CAREER SIMULATION PLATFORM</span>
+                <h2 id="welcomeName">Welcome back!</h2>
+            </div>
+
+            <div class="top-user">
+                <span class="online-dot"></span>
+                <span id="topName">Learner</span>
+                <div class="avatar small">✦</div>
+            </div>
+        </header>
+
+
+        <!-- WELCOME BANNER -->
+        <section id="overview" class="welcome-banner">
+
+            <div>
+                <span class="eyebrow">✦ YOUR CAREER JOURNEY STARTS HERE</span>
+
+                <h1>Learn. Work. <span>Grow.</span></h1>
+
+                <p>
+                    Enter a virtual professional workspace. Explore industries,
+                    experience company-inspired challenges and collaborate with AI agents.
+                </p>
+
+                <a href="#industries" class="primary-btn">
+                    Explore Industries →
+                </a>
+            </div>
+
+            <div class="banner-art">
+                <div class="glow-circle">🤖</div>
+                <span class="floating f1">✦ AI AGENT</span>
+                <span class="floating f2">⚡ EARN XP</span>
+            </div>
+
+        </section>
+
+
+        <!-- PLAYER STATS -->
+        <section class="stats-grid">
+
+            <div class="stat-card">
+                <span>▤ Total Tasks</span>
+                <h2 id="totalTasks">0</h2>
+                <small>Your assigned missions</small>
+            </div>
+
+            <div class="stat-card">
+                <span>✓ Completed</span>
+                <h2 id="completedTasks">0</h2>
+                <small>Successfully completed</small>
+            </div>
+
+            <div class="stat-card">
+                <span>★ Experience Points</span>
+                <h2 id="xpValue">0 XP</h2>
+                <small>Your career progress</small>
+            </div>
+
+            <div class="stat-card">
+                <span>◆ Current Level</span>
+                <h2 id="levelValue">1</h2>
+                <small>Keep learning and growing</small>
+            </div>
+
+        </section>
+
+
+        <!-- INDUSTRIES -->
+        <section id="industries" class="section">
+
+            <div class="section-heading">
+                <div>
+                    <span class="eyebrow">EXPLORE OPPORTUNITIES</span>
+                    <h2>Choose Your Industry</h2>
+                    <p>Select an industry to explore its companies and professional challenges.</p>
+                </div>
+            </div>
+
+            <div class="industry-grid" id="industryGrid">
+
+                <button class="industry-card selected" data-industry="Technology">
+                    <span>💻</span>
+                    <strong>Technology</strong>
+                    <small>IT & Software</small>
+                </button>
+
+                <button class="industry-card" data-industry="Healthcare">
+                    <span>🏥</span>
+                    <strong>Healthcare</strong>
+                    <small>Medical & Pharma</small>
+                </button>
+
+                <button class="industry-card" data-industry="Finance">
+                    <span>🏦</span>
+                    <strong>Finance</strong>
+                    <small>Banking & FinTech</small>
+                </button>
+
+                <button class="industry-card" data-industry="Retail">
+                    <span>🛒</span>
+                    <strong>Retail</strong>
+                    <small>E-commerce</small>
+                </button>
+
+                <button class="industry-card" data-industry="Marketing">
+                    <span>📢</span>
+                    <strong>Marketing</strong>
+                    <small>Digital Marketing</small>
+                </button>
+
+                <button class="industry-card" data-industry="Manufacturing">
+                    <span>⚙️</span>
+                    <strong>Manufacturing</strong>
+                    <small>Industrial Operations</small>
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <!-- COMPANIES -->
+        <section id="companies" class="section">
+
+            <div class="section-heading">
+                <div>
+                    <span class="eyebrow">ORGANIZATION EXPLORER</span>
+                    <h2>Choose Your Company</h2>
+                    <p id="companyDescription">
+                        Select a company to explore professional practice missions.
+                    </p>
+                </div>
+            </div>
+
+            <div class="company-grid" id="companyGrid"></div>
+
+        </section>
+
+
+        <!-- MISSIONS -->
+        <section id="missions" class="section">
+
+            <div class="section-heading">
+                <div>
+                    <span class="eyebrow">YOUR NEXT CHALLENGE</span>
+                    <h2>Mission Control</h2>
+                    <p>Complete each mission to unlock your next professional challenge.</p>
+                </div>
+            </div>
+
+            <div class="task-panel">
+
+                <div class="task-main">
+
+                    <span class="task-tag" id="taskCompany">TECHNOLOGY</span>
+
+                    <h2 id="taskTitle">Select a company to get started</h2>
+
+                    <p id="taskDescription">
+                        Your company-inspired practice mission will appear here.
+                    </p>
+
+                    <h3>Mission Requirements</h3>
+
+                    <ul id="taskRequirements">
+                        <li>Choose an industry.</li>
+                        <li>Select a company.</li>
+                        <li>Start your practice mission.</li>
+                    </ul>
+
+                    <button id="beginTaskBtn" class="primary-btn">
+                        Begin Simulation →
+                    </button>
+
+                </div>
+
+                <div class="task-side">
+
+                    <div class="side-info">
+                        <span>◷ Difficulty</span>
+                        <strong id="taskDifficulty">Medium</strong>
+                    </div>
+
+                    <div class="side-info">
+                        <span>★ Reward</span>
+                        <strong id="taskReward">+100 XP</strong>
+                    </div>
+
+                    <div class="side-info">
+                        <span>▣ Organization</span>
+                        <strong id="taskOrganization">Not selected</strong>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- AI AGENTS -->
+        <section id="agents" class="section">
+
+            <div class="section-heading">
+                <div>
+                    <span class="eyebrow">INTELLIGENT AUTOMATION</span>
+                    <h2>Multi-Agent Collaboration</h2>
+                    <p>Specialized AI agents coordinate your professional task workflow.</p>
+                </div>
+            </div>
+
+            <div class="agent-grid">
+
+                <div class="agent-card">
+                    <span>🔍</span>
+                    <h3>Analysis Agent</h3>
+                    <p>Understands the task and identifies its requirements.</p>
+                    <small>01 · ANALYZE</small>
+                </div>
+
+                <div class="agent-card">
+                    <span>📋</span>
+                    <h3>Assignment Agent</h3>
+                    <p>Organizes and assigns your practice mission.</p>
+                    <small>02 · ASSIGN</small>
+                </div>
+
+                <div class="agent-card">
+                    <span>🛡️</span>
+                    <h3>Evaluation Agent</h3>
+                    <p>Evaluates your submitted work using AI.</p>
+                    <small>03 · EVALUATE</small>
+                </div>
+
+                <div class="agent-card">
+                    <span>💬</span>
+                    <h3>Feedback Agent</h3>
+                    <p>Provides feedback and improvement suggestions.</p>
+                    <small>04 · FEEDBACK</small>
+                </div>
+
+            </div>
+
+            <p id="agentStatus" class="agent-status">
+                AI agents are ready for your practice mission.
+            </p>
+
+        </section>
+
+
+        <!-- SUBMISSION -->
+        <section id="submission" class="section">
+
+            <div class="section-heading">
+                <div>
+                    <span class="eyebrow">SHOW YOUR SKILLS</span>
+                    <h2>Submit Your Work</h2>
+                    <p>Upload your completed mission for AI evaluation.</p>
+                </div>
+            </div>
+
+            <div class="upload-panel">
+
+                <div class="upload-content">
+
+                    <div class="upload-icon">☁</div>
+
+                    <h3>Upload Your Completed Work</h3>
+
+                    <p>
+                        Choose a supported PDF, DOCX, PPTX, TXT or image file.
+                    </p>
+
+                    <input
+                        type="file"
+                        id="taskFile"
+                        accept=".pdf,.docx,.pptx,.png,.jpg,.jpeg,.txt"
+                    >
+
+                    <label for="taskFile" class="primary-btn">
+                        Choose File
+                    </label>
+
+                    <p id="fileName">No file selected</p>
+
+                    <button id="submitTaskBtn" class="primary-btn">
+                        Submit Mission →
+                    </button>
+
+                    <p id="submissionMessage" class="submission-message"></p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- AI CHAT -->
+        <section id="ai-chat" class="section">
+
+            <div class="section-heading">
+                <div>
+                    <span class="eyebrow">YOUR PERSONAL AI MENTOR</span>
+                    <h2>Chat with WorkSim AI</h2>
+                    <p>Ask questions, get hints and improve your professional skills.</p>
+                </div>
+            </div>
+
+            <div class="chat-panel">
+
+                <div class="chat-header">
+
+                    <div class="chat-avatar">✦</div>
+
+                    <div>
+                        <h3>WorkSim AI Assistant</h3>
+                        <small>
+                            <span class="online-dot"></span>
+                            Gemini AI · Online
+                        </small>
+                    </div>
+
+                </div>
+
+                <div id="chatMessages" class="chat-messages">
+
+                    <div class="chat-message ai-message">
+
+                        <div class="message-avatar">✦</div>
+
+                        <div class="message-content">
+                            <strong>WorkSim AI</strong>
+                            <p>
+                                Hello! 👋 I'm your AI career mentor.
+                                Ask me about your missions, skills or career journey.
+                                Let's grow together!
+                            </p>
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <div class="chat-input-area">
+
+                    <input
+                        type="text"
+                        id="chatInput"
+                        placeholder="Ask WorkSim AI anything..."
+                        autocomplete="off"
+                    >
+
+                    <button id="sendChatBtn" type="button">
+                        Send ➤
+                    </button>
+
+                </div>
+
+                <p class="chat-hint">✦ Powered by Gemini AI</p>
+
+            </div>
+
+        </section>
+
+
+        <!-- PERFORMANCE -->
+        <section id="performance" class="section">
+
+            <div class="section-heading">
+                <div>
+                    <span class="eyebrow">YOUR GROWTH</span>
+                    <h2>Performance Overview</h2>
+                    <p>Track your progress as you complete professional missions.</p>
+                </div>
+            </div>
+
+            <div class="performance-panel">
+
+                <div>
+                    <span class="performance-number" id="performancePercent">0%</span>
+                    <p>Task completion progress</p>
+                </div>
+
+                <div class="progress-track">
+                    <div id="progressBar" class="progress-fill"></div>
+                </div>
+
+                <p id="progressText">
+                    Complete your first task to begin your progress journey.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- LEADERBOARD -->
+        <section id="leaderboard" class="section">
+
+            <div class="section-heading">
+                <div>
+                    <span class="eyebrow">GLOBAL RANKINGS</span>
+                    <h2>🏆 Leaderboard</h2>
+                    <p>Compete with other learners, earn XP and climb the rankings!</p>
+                </div>
+            </div>
+
+            <div class="leaderboard-panel">
+
+                <div class="leaderboard-header">
+                    <h3>Top Players</h3>
+                    <span>⚡ XP Rankings</span>
+                </div>
+
+                <div class="leaderboard-table">
+
+                    <div class="leaderboard-row leaderboard-columns">
+                        <span>Rank</span>
+                        <span>Player</span>
+                        <span>Level</span>
+                        <span>XP</span>
+                    </div>
+
+                    <div id="leaderboardList">
+                        <p class="leaderboard-loading">
+                            Loading rankings...
+                        </p>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- FOOTER -->
+        <footer class="dashboard-footer">
+            © 2026 WorkSim AI · Learn. Work. Grow.
+        </footer>
+
+    </main>
+
+</div>
+
+<script src="dashboard.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,10 @@
+Flask
+Flask-Cors
+pymongo
+python-dotenv
+bcrypt
+PyJWT
+pypdf
+python-docx
+python-pptx
+gunicorn

@@ -1,0 +1,17 @@
+﻿# Environment secrets
+.env
+**/.env
+
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+
+# Dependencies
+node_modules/
+
+# Editor and system files
+.vscode/
+.DS_Store
+Thumbs.db

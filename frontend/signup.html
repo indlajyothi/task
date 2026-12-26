@@ -1,0 +1,165 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Create Account | WorkSim AI</title>
+    <link rel="stylesheet" href="signup.css">
+</head>
+<body>
+
+<header class="navbar">
+    <a href="index.html" class="logo">✦ WorkSim<span>AI</span></a>
+    <a href="login.html" class="top-link">Already registered? Sign In ↗</a>
+</header>
+
+<main class="signup-layout">
+
+    <section class="signup-info">
+        <span class="tag">✦ YOUR JOURNEY BEGINS HERE</span>
+        <h1>Build Your<br><span>Future With AI.</span></h1>
+        <p>Join WorkSim AI and experience real-world company tasks,
+           intelligent AI mentorship and professional skill development.</p>
+
+        <div class="feature">
+            <span>✦</span>
+            <div>
+                <strong>Real-World Missions</strong>
+                <small>Practice industry-inspired tasks.</small>
+            </div>
+        </div>
+
+        <div class="feature">
+            <span>⌘</span>
+            <div>
+                <strong>Intelligent AI Agents</strong>
+                <small>Learn with personalized guidance.</small>
+            </div>
+        </div>
+
+        <div class="feature">
+            <span>★</span>
+            <div>
+                <strong>Track Your Growth</strong>
+                <small>Build skills and earn achievements.</small>
+            </div>
+        </div>
+    </section>
+
+    <section class="signup-card">
+        <div class="card-heading">
+            <span class="tag">CREATE YOUR ACCOUNT</span>
+            <h2>Get Started!</h2>
+            <p>Enter your details to join WorkSim AI.</p>
+        </div>
+
+        <form id="signupForm">
+
+            <label for="name">Full Name</label>
+            <input type="text" id="name"
+                   placeholder="Enter your full name" required>
+
+            <label for="email">Email Address</label>
+            <input type="email" id="email"
+                   placeholder="Enter your email" required>
+
+            
+
+<select id="role" required>
+    <option value="">Select your career path</option>
+
+    <optgroup label="Technology & IT">
+        <option>Frontend Developer</option>
+        <option>Backend Developer</option>
+        <option>Full Stack Developer</option>
+        <option>Python Developer</option>
+        <option>AI & Machine Learning</option>
+        <option>Data Analyst</option>
+        <option>Cybersecurity</option>
+        <option>Cloud Computing</option>
+        <option>UI/UX Designer</option>
+    </optgroup>
+
+    <optgroup label="Healthcare & Medicine">
+        <option>Healthcare Administration</option>
+        <option>Medical Coding</option>
+        <option>Hospital Management</option>
+        <option>Healthcare Analytics</option>
+    </optgroup>
+
+    <optgroup label="Finance & Banking">
+        <option>Financial Analyst</option>
+        <option>Accounting</option>
+        <option>Banking</option>
+        <option>Investment Analysis</option>
+        <option>FinTech</option>
+    </optgroup>
+
+    <optgroup label="Marketing & Media">
+        <option>Digital Marketing</option>
+        <option>Social Media Management</option>
+        <option>Content Writing</option>
+        <option>SEO Specialist</option>
+        <option>Brand Management</option>
+    </optgroup>
+
+    <optgroup label="Business & Management">
+        <option>Business Analyst</option>
+        <option>Human Resources</option>
+        <option>Project Management</option>
+        <option>Operations Management</option>
+        <option>Entrepreneurship</option>
+    </optgroup>
+
+    <optgroup label="Design & Architecture">
+        <option>Graphic Designer</option>
+        <option>Interior Designer</option>
+        <option>Architect</option>
+    </optgroup>
+
+    
+
+    <optgroup label="Engineering & Manufacturing">
+        <option>Mechanical Engineering</option>
+        <option>Civil Engineering</option>
+        <option>Electrical Engineering</option>
+        <option>Electronics Engineering</option>
+        <option>Quality Control</option>
+    </optgroup>
+</select>
+            </select>
+
+            <label for="password">Create Password</label>
+            <input type="password" id="password"
+                   placeholder="Minimum 8 characters" required>
+
+            <label for="confirmPassword">Confirm Password</label>
+            <input type="password" id="confirmPassword"
+                   placeholder="Re-enter your password" required>
+
+            <label class="terms">
+                <input type="checkbox" id="terms" required>
+                <span>I agree to the Terms & Conditions.</span>
+            </label>
+
+            <button type="submit" class="signup-btn">
+                Create Account →
+            </button>
+
+            <p id="message" aria-live="polite"></p>
+        </form>
+
+        <p class="signin">
+            Already have an account?
+            <a href="login.html">Sign In</a>
+        </p>
+    </section>
+
+</main>
+
+<footer>© 2026 WorkSim AI. All rights reserved.</footer>
+
+<script src="signup.js"></script>
+</body>
+</html>
