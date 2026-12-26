@@ -1,4 +1,6 @@
 
+const API_BASE_URL = "https://worksim-ai-backend.onrender.com";
+
 const signupForm = document.getElementById("signupForm");
 const message = document.getElementById("message");
 
@@ -38,7 +40,7 @@ signupForm.addEventListener("submit", async (event) => {
         message.style.color = "#8b5cf6";
         message.textContent = "Creating your account...";
 
-        const response = await fetch("http://127.0.0.1:5000/api/auth/register", {
+        const response = await fetch(`${API_BASE_URL}/api/auth/register`, {
             method: "POST",
             headers: {
                 "Content-Type": "application/json"

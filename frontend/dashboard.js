@@ -1,4 +1,6 @@
 
+const API_BASE_URL = "https://worksim-ai-backend.onrender.com";
+
 document.addEventListener("DOMContentLoaded", () => {
 
     // ================= USER INFORMATION =================
@@ -506,7 +508,7 @@ document.addEventListener("DOMContentLoaded", () => {
             $("fileName").textContent = "No file selected";
 
             const response = await fetch(
-                `http://127.0.0.1:5000/api/progress/status?industry=${encodeURIComponent(industry)}&company=${encodeURIComponent(company)}`,
+                "https://worksim-ai-backend.onrender.com/api/progress/status?industry=${encodeURIComponent(industry)}&company=${encodeURIComponent(company)}`,
                 {
                     headers: {
                         "Authorization": `Bearer ${token}`
@@ -708,7 +710,7 @@ document.addEventListener("DOMContentLoaded", () => {
         try {
 
             const response = await fetch(
-                "http://127.0.0.1:5000/api/agents/evaluate",
+                "https://worksim-ai-backend.onrender.com/api/agents/evaluate",
                 {
                     method: "POST",
                     headers: {
@@ -922,7 +924,7 @@ document.addEventListener("DOMContentLoaded", () => {
         try {
 
             const response = await fetch(
-                "http://127.0.0.1:5000/api/agents/chat",
+                "https://worksim-ai-backend.onrender.com/api/agents/chat",
                 {
                     method: "POST",
                     headers: {
@@ -975,7 +977,7 @@ document.addEventListener("DOMContentLoaded", async () => {
     try {
 
         const response = await fetch(
-            "http://127.0.0.1:5000/api/leaderboard"
+            "https://worksim-ai-backend.onrender.com/api/leaderboard"
         );
 
         const data = await response.json();

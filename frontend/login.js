@@ -1,4 +1,6 @@
 
+const API_BASE_URL = "https://worksim-ai-backend.onrender.com";
+
 const passwordInput = document.getElementById("password");
 const togglePassword = document.getElementById("togglePassword");
 const loginForm = document.getElementById("loginForm");
@@ -18,7 +20,7 @@ document.getElementById("forgotLink").addEventListener("click", (event) => {
     message.textContent = "Password recovery will be available soon.";
 });
 
-// Login with Backend
+// Login with Live Backend
 loginForm.addEventListener("submit", async (event) => {
     event.preventDefault();
 
@@ -37,7 +39,7 @@ loginForm.addEventListener("submit", async (event) => {
         message.style.color = "#8b5cf6";
         message.textContent = "Authenticating your account...";
 
-        const response = await fetch("http://127.0.0.1:5000/api/auth/login", {
+        const response = await fetch(`${API_BASE_URL}/api/auth/login`, {
             method: "POST",
             headers: {
                 "Content-Type": "application/json"
