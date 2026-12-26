@@ -30,7 +30,8 @@ CORS(
         }
     }
 )
-
+if not connect_database():
+    raise RuntimeError("MongoDB Atlas connection failed!")
 # Register API routes
 app.register_blueprint(auth_bp, url_prefix="/api/auth")
 app.register_blueprint(agents_bp, url_prefix="/api/agents")
@@ -91,12 +92,6 @@ def leaderboard():
             "message": "Could not load leaderboard."
         }), 500
 if __name__ == "__main__":
-    if connect_database():
-        print("MongoDB Atlas connected successfully!")
-        print("WorkSim AI backend started!")
-
-        port = int(os.environ.get("PORT", 5000))
-        app.run(host="0.0.0.0", port=port, debug=False)
-        
-    else:
-        print("MongoDB connection failed. Server not started.")
+    print("WorkSim AI backend started!")
+    port = int(os.environ.get("PORT", 5000))
+    app.run(host="0.0.0.0", port=port, debug=False)
